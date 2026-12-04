@@ -35,8 +35,8 @@ O bot está desenhado para correr num ambiente *cloud* gratuito como o PythonAny
 ```bash
 git clone https://github.com/o-teu-user/NutriBot.git
 cd NutriBot
-python -m venv env
-source env/bin/activate
+python -m venv env #LINUX
+source env/bin/activate #LINUX 
 pip install python-telegram-bot google-genai python-dotenv
 ```
 
